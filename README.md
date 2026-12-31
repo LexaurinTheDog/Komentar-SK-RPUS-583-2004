@@ -19,3 +19,5 @@ Doslovné znenie zákona bolo prevzaté **strojovo z oficiálneho portálu Slov-
 Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](LICENSE). Výkladový text je © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je“, bez záruky správnosti či úplnosti, a nie je právnou radou.
 
 Ďalšie komentáre: [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog)
+
+[Judikatúra](judikatura/README.md)

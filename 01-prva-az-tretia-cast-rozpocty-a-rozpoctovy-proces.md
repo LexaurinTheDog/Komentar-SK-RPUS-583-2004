@@ -38,6 +38,19 @@ Odsek 3 je kolíznym pravidlom: na obce, vyššie územné celky a nimi zriaden�
 
 Príklad: Ak zákon neobsahuje osobitné pravidlo pre hospodárenie príspevkovej organizácie zriadenej mestom, použije sa všeobecná úprava podľa odseku 3 (porovnaj aj § 4 ods. 4 druhú vetu).
 
+
+<a name="jud-sk-d67880517cba65b67da5"></a>
+
+**Judikatúra — § 1**
+
+[Kompetenčný senát Najvyššieho súdu Slovenskej republiky a Najvyššieho správneho súdu Slovenskej republiky · 18SKomp/11/2025 · 2025-11-10 · ECLI:SK:NSSSR:2025:9625200215.1](judikatura/c34966b1067e02918272d29a.md)
+
+**Relevantné odôvodnenie**
+
+> Takto poukázané prostriedky sa teda stávajú príjmom rozpočtu mesta a jeho majetkom; príjmom rozpočtu mestskej časti sa stanú len vtedy a v rozsahu, ako to určí mestské zastupiteľstvo v štatúte (porov. aj cit. § 1 ods. 2 zákona č. 583/2004 Z. z.), resp. podľa jeho § 40 písm. a) v rozpočte mesta.
+
+**Význam pre ustanovenie** — Súd spojil vznik a rozsah príjmu mestskej časti z poukázaných prostriedkov s rozhodnutím mestského zastupiteľstva a odkázal aj na § 1 ods. 2.
+
 ### § 2 — Vymedzenie pojmov
 
 **Znenie predpisu:**
